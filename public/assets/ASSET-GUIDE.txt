@@ -1,0 +1,42 @@
+FTDF LOCAL ASSET GUIDE
+
+Official logo:
+images/logo/ftdf-logo.jpg
+
+Supplied event photographs (optimized WebP):
+images/hero/miss-mrs-tamil-nadu-crown-reveal.webp
+images/events/event-stage-speaker.webp
+images/gallery/industrial-icon-awards-group-wide.webp
+images/gallery/industrial-icon-awards-group-close.webp
+images/gallery/industrial-icon-awards-stage.webp
+images/gallery/industrial-icon-awards-team.webp
+images/gallery/miss-mrs-tamil-nadu-stage.webp
+images/gallery/miss-mrs-tamil-nadu-finalists.webp
+
+Update event years, dates, venue details, leadership names and biographies in:
+src/data/siteContent.js
+
+The podium photograph is used as an event moment only. No person's name or official FTDF role has been assumed.
+The supplied photos do not establish a future event date; update upcomingEvents when FTDF confirms its next event.
+
+NEW SUPPLIED ASSETS:
+images/team/ramki-event-director.webp — Event Director Ramki (podium photograph)
+images/team/siva-event-director.webp — Event Director Siva (award presentation photograph)
+images/events/indian-industry-icon-awards-poster.webp — Indian Industry Icon Awards event artwork
+images/dignitaries/tamilisai-soundararajan-award-presentation.webp — award presentation photograph supplied for Governor Awards section
+
+Upcoming event:
+Indian Business Awards — 23 December 2026. Venue is marked to be announced.
+
+Event coordinators:
+Siva Muthu Sai, Ayyanar, Jay.
+
+VIDEOS ADDED:
+videos/award.mp4 — FTDF Awards event highlights
+videos/award6.mp4 — FTDF Awards ceremony moments
+
+Video titles and poster images can be edited in src/data/siteContent.js.
+
+HERO IMAGE UPDATE:
+images/hero/miss-world-hero.webp — user-selected Miss/Mrs Tamil Nadu Crown Reveal stage photo, used as the homepage hero image.
+The original image remains in the gallery folder as well.
